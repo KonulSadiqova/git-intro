@@ -1,2 +1,7 @@
+ HEAD
 Change from feature branch
 Change from main
+
+Message from main branch
+Message from feature branch
+>>>>>>> parent of 53563ed (Change message in main)
